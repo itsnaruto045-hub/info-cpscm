@@ -1,0 +1,9 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body, html { width:100%; height:100%; font-family:Arial,sans-serif; overflow:hidden; color:#fff; }
+canvas { position:fixed; top:0; left:0; width:100%; height:100%; z-index:-1; }
+.container { position:relative; text-align:center; top:50%; transform:translateY(-50%); }
+h1 { font-size:3em; text-shadow:0 0 10px #00ffe0,0 0 20px #00aaff; }
+p { margin:20px 0; font-size:1.5em; text-shadow:0 0 5px #fff; }
+.buttons button { background:linear-gradient(45deg,#ff0066,#00ffff,#ffcc00,#ff0066); border:none; padding:15px 30px; margin:10px; font-size:1.2em; color:white; border-radius:10px; cursor:pointer; transition:0.3s all; animation:float 3s ease-in-out infinite; }
+.buttons button:hover { transform:scale(1.1) rotate(-5deg); box-shadow:0 0 20px #fff; }
+@keyframes float { 0%,100% { transform:translateY(0px); } 50% { transform:translateY(-10px); } }
